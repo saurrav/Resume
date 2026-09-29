@@ -10,7 +10,7 @@ export const personalInfo = {
   brandName: "SAURAV SUNIL",
   title: "FULL STACK SOFTWARE DEVELOPER",
   location: "Kerala, India",
-  phone: "+971 545276273, +91 8289894550",
+  phone: "+971522239890, +918289894550",
   emails: {
     primary: "sauravsunil005@gmail.com",
     secondary: "sauravsunil003e@gmail.com",
@@ -28,7 +28,7 @@ export const socialLinks = {
 
 export const heroContent = {
   greeting: "Hi, I'm SAURAV SUNIL",
-  titleHighlight: "FULL STACK SOFTWARE ENGINEER",
+  titleHighlight: "FULL STACK SOFTWARE ENGINEER/ DEVELOPER",
   subtitle:
     "Adaptive Full Stack Software Engineer & Application Developer. A fast learner driven by curiosity.",
   ctaPrimary: { text: "View My Work", href: "#projects" },
