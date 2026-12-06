@@ -96,7 +96,7 @@ export const technicalSkills = {
       skills: [
         { name: "Django", level: 95 },
         { name: "Flask", level: 90 },
-        { name: "ASP.NET MVC", level: 95 },
+        { name: "ASP.NET Core / MVC", level: 95 },
         { name: "Laravel", level: 90 },
 
       ]
