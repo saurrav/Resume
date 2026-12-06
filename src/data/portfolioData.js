@@ -201,9 +201,29 @@ export const leadershipList = [
 // Brand New Internships Data
 export const internshipsList = [
   {
+    organization: "CYBERZONE, MEDIPLUS, AJMAN",
+    role: "SOFTWARE ENGINEER",
+    duration: "since 2026",
+    skills: ["EMR (Electronic Medical Record) Integration",
+      "Built-in Advance Data Analytics & Visualization",
+      "Application Security (OWASP Top 10)",
+      "Automated Form Builder",
+      "Lab Integration System (LIS)",
+      "Built-in Report Generator",
+      "L1 Production Support",
+      "Generative AI (Google MedGemma) & RAG Integration",
+      "Product Innovation & Prototyping (DOH/DHA/SHA Compliance)"],
+    tech: ["ASP.NET Core",
+      "JavaScript ES6+",
+      "Chart.js",
+      "SQL Server",
+      "Bootstrap5"
+    ]
+  },
+  {
     organization: "EXTERN TECHNOLOGY, KAREOMED, ABU DHABI",
     role: "SOFTWARE ENGINEER",
-    duration: "since 2025",
+    duration: "since 2025-2026",
     skills: ["EMR(Electronic Medical Record) Integration",
       "Data Analytics & Visualization",
       "Application Security (OWASP Top 10)",

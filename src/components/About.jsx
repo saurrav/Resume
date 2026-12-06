@@ -84,7 +84,7 @@ const About = () => {
             {aboutContent.bio.after}
           </p>
 
-          <p className="text-lg italic text-gray-300">📍 UAE , Abu Dhabi</p>
+          <p className="text-lg italic text-gray-300">📍 UAE , Ajman</p>
 
           {/* Horizontal Skills Row */}
           <div className="flex items-center gap-10 mt-8">
