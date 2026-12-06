@@ -122,6 +122,7 @@ export const technicalSkills = {
     {
       title: "Additional Skills",
       skills: [
+        { name: "LLM Fine-Tuning (QLoRA/Unsloth)", level: 95 },
         { name: "Prompt Engineering", level: 95 },
         { name: "CyberSecurity", level: 95 },
         { name: "Power BI", level: 75 }
@@ -274,6 +275,31 @@ export const projects = [
     id: "foodmesh",
     number: "01",
     badge: "🚀 Flagship Project",
+    title: "Custom Fine-Tuned LLM Chatbot | ChatbotX V2 (2026)",
+    description: `
+    【✪】 Replaced the Gemini-API pipeline with a self-contained Qwen2.5 model, fine-tuned via QLoRA (Unsloth) directly on each document's content — answers come only from the document, with zero external LLM calls.
+    【✪】 Built an automated PDF-to-training-data pipeline in Python (OCR for scanned docs, direct extraction for digital ones), turning a raw PDF into a fine-tuned chat agent with no manual dataset work.
+    【✪】 Engineered a custom 4-layer document security pipeline (raw binary scanning, magic-byte validation) blocking malicious macros, embedded scripts, and prompt-injection attacks.
+    【✪】 Exported the fine-tuned model to quantized GGUF and self-hosted it via Ollama — no per-query API cost, documents never leave the host.
+    【✪】 Tuned model size/quantization for CPU/low-VRAM inference, trading a general hosted LLM for a lightweight, document-specific agent.
+    `,
+    techTags: [
+      "Python",
+      "Node.js/Express",
+      "Vanilla JS",
+      "Qwen2.5 + QLoRA (Unsloth)",
+      "Ollama"
+    ],
+    links: {
+      // demo: 'https://pdf-gemini-chatbot-omega.vercel.app/',
+      // demoText: 'Live Preview',
+    },
+    isFlagship: true,
+  },
+  {
+    id: "foodmesh",
+    number: "02",
+    badge: "🚀 Flagship Project",
     title: "Embeddable AI & Document Analysis Module | ChatbotX (2026)",
     description: `
     【✪】 Architected a Zero-Infrastructure AI Module: Engineered a lightweight, drop-in Node.js/Express module that parses enterprise PDFs and provides an embeddable AI chatbot interface, eliminating the need for complex vector databases or external orchestration frameworks.
@@ -296,7 +322,7 @@ export const projects = [
   },
   {
     id: "foodmesh",
-    number: "02",
+    number: "03",
     badge: "🚀 Flagship Project",
     title: "AI Powered-Speech & Voice Tutoring Platform | EDU BUDDY AI (2026)",
     description: `
@@ -322,7 +348,7 @@ export const projects = [
   },
   {
     id: "foodmesh",
-    number: "03",
+    number: "04",
     badge: "🚀 Flagship Project",
     title: "Autonomous Resource Management | Cron Pilot 2026",
     description: `
@@ -348,7 +374,7 @@ export const projects = [
   },
   {
     id: "karigar",
-    number: "04",
+    number: "05",
     badge: null,
     title: "Algorithmic Crypto Trading Bot | Astra 2024",
     description: `
@@ -367,7 +393,7 @@ export const projects = [
   },
   {
     id: "sentiment-analysis",
-    number: "05",
+    number: "06",
     badge: "🚀 Flagship Project",
     title: "AI-Powered EMR System – CIBERNETICO (2020)",
     description: `
