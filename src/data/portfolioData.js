@@ -83,7 +83,7 @@ export const skillsContent = {
 export const technicalSkills = {
   categories: [
     {
-      title: "Full Stack",
+      title: "Frontend",
       skills: [
         { name: "HTML", level: 95 },
         { name: "Next.Js", level: 80 },
@@ -92,7 +92,7 @@ export const technicalSkills = {
       ]
     },
     {
-      title: "Backend",
+      title: "Frameworks",
       skills: [
         { name: "Django", level: 95 },
         { name: "Flask", level: 90 },
@@ -106,7 +106,8 @@ export const technicalSkills = {
       skills: [
         { name: "MongoDB", level: 95 },
         { name: "MySQL", level: 95 },
-        { name: "SQLite", level: 95 }
+        { name: "SQL Server", level: 95 },
+        { name: "SQLite", level: 95 },
       ]
     },
     {
