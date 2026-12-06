@@ -367,7 +367,7 @@ export const projects = [
       "Android storage",
     ],
     links: {
-      demo: 'https://apkpure.net/cronpilot/com.kairosfortis.cronpilot',
+      demo: 'https://apkpure.com/cronpilot/com.kairosfortis.cronpilot',
       demoText: 'Live App',
     },
     isFlagship: true,
