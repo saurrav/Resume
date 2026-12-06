@@ -98,7 +98,6 @@ export const technicalSkills = {
         { name: "Flask", level: 90 },
         { name: "ASP.NET Core / MVC", level: 95 },
         { name: "Laravel", level: 90 },
-
       ]
     },
     {
