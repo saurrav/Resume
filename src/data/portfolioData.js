@@ -217,7 +217,8 @@ export const internshipsList = [
       "JavaScript ES6+",
       "Chart.js",
       "SQL Server",
-      "Bootstrap5"
+      "Bootstrap5",
+      "Ollama",
     ]
   },
   {
