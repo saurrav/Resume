@@ -39,6 +39,15 @@ const LaravelIcon = () => (
   </div>
 );
 
+const SlothIcon = () => (
+  <div className="flex flex-col items-center gap-2">
+    <div className="w-16 h-16 md:w-20 md:h-20 flex items-center justify-center p-2 overflow-hidden">
+      <img src="/sloth.png" alt="NextJunsloth" className="w-full h-full object-contain" />
+    </div>
+    <span className="text-xs font-bold text-white/70 uppercase tracking-wider">Unsloth</span>
+  </div>
+);
+
 const About = () => {
   return (
     <section id="about" className="bg-[#1c1c1c] pt-20 pb-40 px-6 md:px-12 w-full relative overflow-hidden font-sans">
@@ -77,14 +86,13 @@ const About = () => {
 
           <h2 className="text-4xl md:text-5xl font-black text-white mb-4">{aboutContent.heading}</h2>
           <p className="text-lg font-bold mb-2 leading-relaxed max-w-3xl text-gray-300">
-            {aboutContent.bio.before}{' '}
-            <span className="text-white text-xl font-black mx-1 tracking-wide uppercase">
+            <span className="text-white text-xl font-black mr-1 tracking-wide uppercase">
               {aboutContent.bio.name}
             </span>
-            {aboutContent.bio.after}
+            {' '}{aboutContent.bio.after}
           </p>
 
-          <p className="text-lg italic text-gray-300">📍 UAE , Ajman</p>
+          <p className="text-lg italic text-gray-300">📍 UAE , AJMAN</p>
 
           {/* Horizontal Skills Row */}
           <div className="flex items-center gap-10 mt-8">
@@ -99,6 +107,9 @@ const About = () => {
             </div>
             <div data-aos="zoom-in" data-aos-delay="750" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
               <NextJSIcon />
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="750" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+              <SlothIcon />
             </div>
           </div>
 

@@ -43,8 +43,8 @@ export const aboutContent = {
   heading: "About Me!",
   bio: {
     //before: "Hi, my name is",
-    name: "Full-Stack Software Engineer & Application Developer",
-    after: "based in Kerala, India. Dedicated to architecting clean, scalable full-stack applications with hands-on experience in LMS(Legal Management System) and EMR(Electronic Medical Record) domains.",
+    name: "Full-Stack Software Engineer & AI Application Developer",
+    after: "based in Kerala, India. Dedicated to architecting clean, scalable full-stack applications and automation, with hands-on experience in LMS(Legal Management System) and EMR(Electronic Medical Record) domains.",
   },
   techStack: ["Django", "ASP.NET MVC ", "Laravel"],
 };
@@ -123,9 +123,9 @@ export const technicalSkills = {
       title: "Additional Skills",
       skills: [
         { name: "LLM Fine-Tuning (QLoRA/Unsloth)", level: 95 },
-        { name: "Prompt Engineering", level: 95 },
+        { name: "Automation", level: 95 },
         { name: "CyberSecurity", level: 95 },
-        { name: "Power BI", level: 75 }
+        { name: "Prompt Engineering", level: 95 }
       ]
     },
   ]
@@ -232,7 +232,6 @@ export const internshipsList = [
       "Cross-System Data Exchange",
       "Product Innovation & Prototyping",
       "L1 Production Support",
-      "Generative AI & RAG Integration",
       "Polyglot Software Development"],
     tech: ["ASP.NET MVC",
       "JavaScript ES6+",
@@ -296,19 +295,20 @@ export const projects = [
     id: "foodmesh",
     number: "01",
     badge: "🚀 Flagship Project",
-    title: "Custom Fine-Tuned LLM Chatbot | ChatbotX V2 (2026)",
+    title: "Mediplus AI Assistant | Self-Hosted Support LLM (2026)",
     description: `
-    【✪】 Replaced the Gemini-API pipeline with a self-contained Qwen2.5 model, fine-tuned via QLoRA (Unsloth) directly on each document's content — answers come only from the document, with zero external LLM calls.
-    【✪】 Built an automated PDF-to-training-data pipeline in Python (OCR for scanned docs, direct extraction for digital ones), turning a raw PDF into a fine-tuned chat agent with no manual dataset work.
-    【✪】 Engineered a custom 4-layer document security pipeline (raw binary scanning, magic-byte validation) blocking malicious macros, embedded scripts, and prompt-injection attacks.
-    【✪】 Exported the fine-tuned model to quantized GGUF and self-hosted it via Ollama — no per-query API cost, documents never leave the host.
-    【✪】 Tuned model size/quantization for CPU/low-VRAM inference, trading a general hosted LLM for a lightweight, document-specific agent.
+    【✪】 Built a production-grade 24/7 support assistant for Mediplus that answers user doubts and error messages instantly, with browser voice input and output.
+    【✪】 Used an AI agent to scan the full codebase, workflows and error codes, and generate an advanced product manual (PDF) as the knowledge source.
+    【✪】 Fine-tuned a Qwen 9B model on the manual using QLoRA (Unsloth) on Google Colab, so answers stay specific to the product.
+    【✪】 Exported the model to quantized GGUF and deployed it on Ollama with a custom Modelfile. It runs on CPU only, with no GPU and no external API cost.
+    【✪】 Integrated the model into the ASP.NET Core backend as a self-hosted chatbot service.
     `,
     techTags: [
       "Python",
-      "Node.js/Express",
-      "Vanilla JS",
-      "Qwen2.5 + QLoRA (Unsloth)",
+      "ASP.NET Core",
+      "Qwen 9B + QLoRA (Unsloth)",
+      "Google Colab",
+      "GGUF",
       "Ollama"
     ],
     links: {
